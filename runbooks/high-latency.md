@@ -15,4 +15,4 @@
 Roll back the last change; in the lab: `curl -s -X POST "http://localhost:8000/chaos?slow_ms=0"`.
 
 ## Escalation
-Owner of `lab14-app` (<your name>), next working day.
+Owner of `lab14-app` (Renata Akhmetshina), next working day.

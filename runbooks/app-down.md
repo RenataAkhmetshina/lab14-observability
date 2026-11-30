@@ -27,5 +27,5 @@ The service is fully unavailable: every request fails. Highest priority.
 - Check `up{job="lab14-app"} == 1` and wait for `[RESOLVED] AppDown` in the webhook output.
 
 ## Escalation
-If not back in 10 min → the team lead / owner of `lab14-app` (<your name>, GitHub `<you>`),
+If not back in 10 min → the team lead / owner of `lab14-app` (Renata Akhmetshina, GitHub `RenataAkhmetshina`),
 then the platform / infrastructure owner if Docker itself is the problem.

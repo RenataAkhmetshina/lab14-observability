@@ -27,4 +27,4 @@ Users get errors on `/api/orders` — orders fail to load. Every minute of this 
 - Wait for `[RESOLVED] HighErrorRate` in `docker compose logs -f webhook`.
 
 ## Escalation
-If not fixed in 15 min → the team lead / owner of `lab14-app` (<your name>, GitHub `<you>`).
+If not fixed in 15 min → the team lead / owner of `lab14-app` (Renata Akhmetshina, GitHub `RenataAkhmetshina`).
